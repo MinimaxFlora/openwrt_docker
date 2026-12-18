@@ -72,6 +72,9 @@ jobs:
           for d in */; do
             [ -f "$d/Makefile" ] && cp -a "$d" staging_feed/
           done
+          # tini is not synced into this repo; point dockerd's version
+          # check at the official packages feed copy.
+          sed -i 's|../tini/Makefile|$(TOPDIR)/feeds/packages/utils/tini/Makefile|' staging_feed/dockerd/Makefile
           count=$(find staging_feed -maxdepth 2 -name Makefile | wc -l)
           echo "Package Makefiles in feed: $count"
           ls staging_feed
@@ -121,8 +124,7 @@ jobs:
         shell: bash
         env:
           PACKAGES: >-
-            luci-app-dockerman packages_utils_containerd packages_utils_docker
-            packages_utils_dockerd packages_utils_runc
+            luci-app-dockerman containerd docker dockerd runc
         run: |
           set -euo pipefail
           docker run --rm \
