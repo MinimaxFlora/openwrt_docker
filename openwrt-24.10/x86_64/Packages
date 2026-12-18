@@ -1,0 +1,700 @@
+Package: containerd
+Version: 2.4.3-r1
+Depends: libc, btrfs-progs, runc
+Source: /feed/containerd
+SourceName: containerd
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: utils
+SourceDateEpoch: 1784877710
+URL: https://containerd.io/
+CPE-ID: cpe:/a:linuxfoundation:containerd
+Maintainer: Gerard Ryan <G.M0N3Y.2503@gmail.com>
+Architecture: x86_64
+Installed-Size: 103290880
+Filename: containerd_2.4.3-r1_x86_64.ipk
+Size: 35753794
+SHA256sum: 1127bbfe2c8b469ff4acee95735c81ac17f5f8ff084d00b1bba1502a705a328a
+Description:  An industry-standard container runtime with an emphasis on simplicity, robustness and portability
+
+Package: docker
+Version: 29.10.2-r1
+Depends: libc
+Source: /feed/docker
+SourceName: docker
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: utils
+SourceDateEpoch: 1784877710
+URL: https://www.docker.com/
+Maintainer: Gerard Ryan <G.M0N3Y.2503@gmail.com>
+Architecture: x86_64
+Installed-Size: 30648320
+Filename: docker_29.10.2-r1_x86_64.ipk
+Size: 10553169
+SHA256sum: 110dcc4a87c1fadff75a6dcd53bc9d0db81f131390be37b896eb731749d70e1c
+Description:  The CLI used in the Docker CE and Docker EE products.
+
+Package: dockerd
+Version: 29.10.2-r1
+Depends: libc, ca-certificates, containerd, nftables-json, libseccomp, kmod-nf-nat, kmod-nf-ipvs, kmod-veth, tini, uci-firewall
+Source: /feed/dockerd
+SourceName: dockerd
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: utils
+Require-User: docker:docker
+SourceDateEpoch: 1784877710
+URL: https://www.docker.com/
+Maintainer: Gerard Ryan <G.M0N3Y.2503@gmail.com>
+Architecture: x86_64
+Installed-Size: 91842560
+Filename: dockerd_29.10.2-r1_x86_64.ipk
+Size: 31288434
+SHA256sum: e820d882e91a066b2ed8e110eb35c40ad5a405c97806a1be4f629eedf3f0ce25
+Description:  The Docker CE Engine.
+
+Package: luci-app-dockerman
+Version: 0.261218.63348
+Depends: libc, luci-base, docker, ttyd, dockerd, docker-compose, ucode-mod-socket
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 266240
+Filename: luci-app-dockerman_0.261218.63348_all.ipk
+Size: 61320
+SHA256sum: aa849905bcd53dbbc1ddff6b5f3aa20b6d2585c5e6c253068d255a8ab08151e6
+Description:  LuCI Support for docker
+
+Package: luci-i18n-dockerman-ar
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-ar_0.261218.63348_all.ipk
+Size: 3676
+SHA256sum: 96fe87b12b2fa5158990e3700b1e936bd0592625afed7ea6efab857334a8f663
+Description:  Translation for luci-app-dockerman - العربية (Arabic)
+
+Package: luci-i18n-dockerman-bg
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-bg_0.261218.63348_all.ipk
+Size: 1803
+SHA256sum: 4cb8bd50fe4fa812250bd54b4bac021cdef5bc8bbd0ea299b68003930fc32408
+Description:  Translation for luci-app-dockerman - български (Bulgarian)
+
+Package: luci-i18n-dockerman-bn
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-bn_0.261218.63348_all.ipk
+Size: 1507
+SHA256sum: aa1b00db1a7861681fbc38a694ae9ba634a1034b16867ffaea0bae90d4b410b7
+Description:  Translation for luci-app-dockerman - বাংলা (Bengali)
+
+Package: luci-i18n-dockerman-ca
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-ca_0.261218.63348_all.ipk
+Size: 1401
+SHA256sum: d5377625125f9912b435126a8a4d096a48c637789396bfaac0225ad3b91f791c
+Description:  Translation for luci-app-dockerman - Català (Catalan)
+
+Package: luci-i18n-dockerman-cs
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 30720
+Filename: luci-i18n-dockerman-cs_0.261218.63348_all.ipk
+Size: 10510
+SHA256sum: 0aa987b7fbc1ecc6aee739bd7e783977d5374e9e2149fb0e22f35e4c25cbc5ca
+Description:  Translation for luci-app-dockerman - Čeština (Czech)
+
+Package: luci-i18n-dockerman-da
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-da_0.261218.63348_all.ipk
+Size: 1686
+SHA256sum: f56434b1e3035756e51149b9d4e9741cf115e85d721e32694583e9a3b881e662
+Description:  Translation for luci-app-dockerman - Dansk (Danish)
+
+Package: luci-i18n-dockerman-de
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-de_0.261218.63348_all.ipk
+Size: 4643
+SHA256sum: 2f375098c1613948fc2b666e8cbd387aee3ba8407d55fb56de8ff3ecc3f99b24
+Description:  Translation for luci-app-dockerman - Deutsch (German)
+
+Package: luci-i18n-dockerman-el
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-el_0.261218.63348_all.ipk
+Size: 1469
+SHA256sum: 290c6c8a6087053ed11b22f66811654eeaec8ecabd7498474279e09209e67ded
+Description:  Translation for luci-app-dockerman - Ελληνικά (Greek)
+
+Package: luci-i18n-dockerman-es
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 30720
+Filename: luci-i18n-dockerman-es_0.261218.63348_all.ipk
+Size: 9982
+SHA256sum: 0d39285a473c1cfb3531818613024bc1986af127eb179dc5f92865a53caafd48
+Description:  Translation for luci-app-dockerman - Español (Spanish)
+
+Package: luci-i18n-dockerman-fa
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-fa_0.261218.63348_all.ipk
+Size: 4701
+SHA256sum: b53ba62c9f35eb571f81171f7964cf1e78992ec0394bb6e9aa17db859d7660ad
+Description:  Translation for luci-app-dockerman - Farsi (Persian)
+
+Package: luci-i18n-dockerman-fi
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-fi_0.261218.63348_all.ipk
+Size: 2027
+SHA256sum: 748134f85609c9a44431a5c6125291e1269c1a00ec6eac83fdcaf2484e4bf44b
+Description:  Translation for luci-app-dockerman - Suomi (Finnish)
+
+Package: luci-i18n-dockerman-fr
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-fr_0.261218.63348_all.ipk
+Size: 4277
+SHA256sum: ea10dce0c93b4ef4d1a44f5d80400b8dd16fa81ea8e1565fbb0972013bfa50be
+Description:  Translation for luci-app-dockerman - Français (French)
+
+Package: luci-i18n-dockerman-ga
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 30720
+Filename: luci-i18n-dockerman-ga_0.261218.63348_all.ipk
+Size: 10470
+SHA256sum: 7e3a9aa196402415f868115a04db75b873413fe859b40243e5042df55f0337ee
+Description:  Translation for luci-app-dockerman - Gaeilge (Irish)
+
+Package: luci-i18n-dockerman-he
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-he_0.261218.63348_all.ipk
+Size: 1526
+SHA256sum: 7d2f7289b6f2bc6ce2e30393b224a92b6e3a7a32da9fa72fe3c0c0de8a5522f9
+Description:  Translation for luci-app-dockerman - עִבְרִית (Hebrew)
+
+Package: luci-i18n-dockerman-hi
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-hi_0.261218.63348_all.ipk
+Size: 1278
+SHA256sum: e021735c9bef242dc98d363e1839e013ddcb514b9f929d6f384c79878a8e08e1
+Description:  Translation for luci-app-dockerman - हिंदी (Hindi)
+
+Package: luci-i18n-dockerman-hu
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-hu_0.261218.63348_all.ipk
+Size: 1896
+SHA256sum: 6d677f9cf720b9267777f73df3e26d990d1d150e7ef8763cdf8c5ce9a929c24d
+Description:  Translation for luci-app-dockerman - Magyar (Hungarian)
+
+Package: luci-i18n-dockerman-it
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-it_0.261218.63348_all.ipk
+Size: 2198
+SHA256sum: 87747efd16f4ea94789cfc9d695f85b38531a135e11abd6f4dc6561ee3691a4d
+Description:  Translation for luci-app-dockerman - Italiano (Italian)
+
+Package: luci-i18n-dockerman-ja
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-ja_0.261218.63348_all.ipk
+Size: 3415
+SHA256sum: 55e75f6f326d3c1eadbbadbb52c8f2576e6f32896a16ff6adb243919cd56791c
+Description:  Translation for luci-app-dockerman - 日本語 (Japanese)
+
+Package: luci-i18n-dockerman-ko
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-ko_0.261218.63348_all.ipk
+Size: 4510
+SHA256sum: 31c927b6381476125abbf7b56bbc3be4054d114c94d1949dec3bfd364e2a88c4
+Description:  Translation for luci-app-dockerman - 한국어 (Korean)
+
+Package: luci-i18n-dockerman-lt
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-lt_0.261218.63348_all.ipk
+Size: 6043
+SHA256sum: c81740e1857f33dbff02e7074e5b33a50954b4fac9b295b212d28166e7ceac6f
+Description:  Translation for luci-app-dockerman - Lietuvių (Lithuanian)
+
+Package: luci-i18n-dockerman-mr
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-mr_0.261218.63348_all.ipk
+Size: 1126
+SHA256sum: 29aab833c5fa848e64eb491ffca0082352459c2994e579e51330fd260c94d481
+Description:  Translation for luci-app-dockerman - Marāṭhī (Marathi)
+
+Package: luci-i18n-dockerman-ms
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-ms_0.261218.63348_all.ipk
+Size: 1280
+SHA256sum: f74ea773f27f1825c1e3d2e34fcf562ee9dae18a2d062d54709362c10ccb75e3
+Description:  Translation for luci-app-dockerman - Bahasa Melayu (Malay)
+
+Package: luci-i18n-dockerman-nl
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-nl_0.261218.63348_all.ipk
+Size: 4225
+SHA256sum: 0965e9a4d590819e74a3ffc850ddc0e51a6ad8fdf8715da6d9e8bf7618954db5
+Description:  Translation for luci-app-dockerman - Nederlands (Dutch)
+
+Package: luci-i18n-dockerman-no
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-no_0.261218.63348_all.ipk
+Size: 1916
+SHA256sum: e8e51fd3b9c513ab4bbf0f6b005f869d72db26ee390dd9f9ddd7f7f10a1bcffe
+Description:  Translation for luci-app-dockerman - Norsk (Norwegian)
+
+Package: luci-i18n-dockerman-pl
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 30720
+Filename: luci-i18n-dockerman-pl_0.261218.63348_all.ipk
+Size: 10407
+SHA256sum: a96c2a3666eee750937317243f52d95384c25768dc8dc2493a365fee0dc84d29
+Description:  Translation for luci-app-dockerman - Polski (Polish)
+
+Package: luci-i18n-dockerman-pt-br
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-pt-br_0.261218.63348_all.ipk
+Size: 4511
+SHA256sum: 83b34d77a38f2e11709ccead259c57ec323629fa57e1024baa2443161b889087
+Description:  Translation for luci-app-dockerman - Português do Brasil (Brazilian Portuguese)
+
+Package: luci-i18n-dockerman-pt
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-pt_0.261218.63348_all.ipk
+Size: 4399
+SHA256sum: 26d63ad1aaec3b2ff1935f9b7cd0df5eaeac5478c313576735d8bbea0e0ce9af
+Description:  Translation for luci-app-dockerman - Português (Portuguese)
+
+Package: luci-i18n-dockerman-ro
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-ro_0.261218.63348_all.ipk
+Size: 4642
+SHA256sum: dffbf27766ef7956ac75ccde01c2d8bd526520c9ea2150a02179efdd2416422f
+Description:  Translation for luci-app-dockerman - Română (Romanian)
+
+Package: luci-i18n-dockerman-ru
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 40960
+Filename: luci-i18n-dockerman-ru_0.261218.63348_all.ipk
+Size: 11699
+SHA256sum: 5f704b8764fb8ad8630dac62e36bc8ee3b99d28f6d6318059c87edc43ec7bf03
+Description:  Translation for luci-app-dockerman - Русский (Russian)
+
+Package: luci-i18n-dockerman-sk
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-sk_0.261218.63348_all.ipk
+Size: 1590
+SHA256sum: ac773af16d7cff2f32b02187ee508f2a28ac99f569d89f6b482793b546d09474
+Description:  Translation for luci-app-dockerman - Slovenčina (Slovak)
+
+Package: luci-i18n-dockerman-sv
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-sv_0.261218.63348_all.ipk
+Size: 4404
+SHA256sum: 6791d2e4fdea1e34000d059275f8a75bd14e35cf6a2b04c90dcc75ef900af5a6
+Description:  Translation for luci-app-dockerman - Svenska (Swedish)
+
+Package: luci-i18n-dockerman-ta
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-ta_0.261218.63348_all.ipk
+Size: 5147
+SHA256sum: aaa0b98323cfab21d01f2c061914bcec0696c89220551c6f21a661788fbfccb3
+Description:  Translation for luci-app-dockerman - Tamil (Tamil)
+
+Package: luci-i18n-dockerman-tr
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-tr_0.261218.63348_all.ipk
+Size: 4587
+SHA256sum: 319fea29b3dac9fe4092c8f8142817b2a02e8cde11d7ef1879ed6d8466406964
+Description:  Translation for luci-app-dockerman - Türkçe (Turkish)
+
+Package: luci-i18n-dockerman-uk
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-uk_0.261218.63348_all.ipk
+Size: 4988
+SHA256sum: ef82cc09438a307f4a6cd972f7cfde4c0a5074aa1e7786b8c9174ec3c0bbfd29
+Description:  Translation for luci-app-dockerman - Українська (Ukrainian)
+
+Package: luci-i18n-dockerman-vi
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-vi_0.261218.63348_all.ipk
+Size: 4573
+SHA256sum: 5269829d02660cd6ad8a7efe93e3609be79595a4081fcc2d7ddde4b168e6e666
+Description:  Translation for luci-app-dockerman - Tiếng Việt (Vietnamese)
+
+Package: luci-i18n-dockerman-yua
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-dockerman-yua_0.261218.63348_all.ipk
+Size: 1104
+SHA256sum: c3c68c3a3740ef67e6519439f25e25e3b5d54c96a37b168c75cf58c84d392903
+Description:  Translation for luci-app-dockerman - Yucateco (Yucatec Maya)
+
+Package: luci-i18n-dockerman-zh-cn
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 30720
+Filename: luci-i18n-dockerman-zh-cn_0.261218.63348_all.ipk
+Size: 10261
+SHA256sum: 7df3ed9169b45fc2cff3af794194af9bf0fbf99572e38dbd413e8b3f569825d2
+Description:  Translation for luci-app-dockerman - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-dockerman-zh-tw
+Version: 0.261218.63348
+Depends: libc, luci-app-dockerman
+Source: /feed/luci-app-dockerman
+SourceName: luci-app-dockerman
+License: AGPL-3.0
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Paul Donald <newtwen+github@gmail.com> Florian Eckert <fe@dev.tdt.de>
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-dockerman-zh-tw_0.261218.63348_all.ipk
+Size: 5931
+SHA256sum: 3de15fce2497690a5af68bbcca62d37ac12568cabb54f1b4eb5084ec9d4989a9
+Description:  Translation for luci-app-dockerman - 正體中文 (Traditional Chinese)
+
+Package: runc
+Version: 1.5.3-r1
+Depends: libc, libseccomp
+Source: /feed/runc
+SourceName: runc
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: utils
+SourceDateEpoch: 1784877710
+URL: https://www.opencontainers.org/
+CPE-ID: cpe:/a:linuxfoundation:runc
+Maintainer: Gerard Ryan <G.M0N3Y.2503@gmail.com>
+Architecture: x86_64
+Installed-Size: 10485760
+Filename: runc_1.5.3-r1_x86_64.ipk
+Size: 3869264
+SHA256sum: a444e2185ccd3ce0630afcb11bf80fbcf84981ac018ab45180a6c2c2f2380a21
+Description:  runc is a CLI tool for spawning and running containers according to the OCI specification.
+
