@@ -8,6 +8,8 @@ cat > /tmp/inner.sh <<'INNER_EOF'
 set -euo pipefail
 
 export CI=""
+# SDK image TARGET env hijacks docker/cli output dir; not needed at build time.
+unset TARGET
 export GITHUB_ACTIONS=""
 export UPSTREAM_URL="${UPSTREAM_URL:-https://downloads.openwrt.org}"
 

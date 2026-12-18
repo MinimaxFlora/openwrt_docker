@@ -64,6 +64,7 @@ define Build/Compile
 		$(GO_PKG_VARS) \
 		GITCOMMIT=$(PKG_GIT_SHORT_COMMIT) \
 		VERSION=$(PKG_VERSION) \
+		TARGET=$(PKG_BUILD_DIR)/build \
 		./scripts/build/binary; \
 	)
 endef
